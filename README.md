@@ -2,6 +2,8 @@
 
 Two text-only skills for turning a small brief into something you can use. One gives a narrator and an illustrator a shared timeline. The other turns selected fictional notes into a short daily update with evidence for every line.
 
+To search a folder of notes offline and cite the original file and lines, use the [offline retrieval kit](https://cjimenz.github.io/CJIMENZ/kits/#retrieval-recipes). To try the storyboard skill, follow the [Module 05 exercise](https://github.com/CJIMENZ/ai-coffee-shop-course/blob/main/labs.md#module-05) or find another task in the [agent guide](https://github.com/CJIMENZ/CJIMENZ/blob/main/AGENTS.md).
+
 | Choose a skill | Start with | Take away |
 | --- | --- | --- |
 | [Narrated storyboard](skills/narrated-storyboard/SKILL.md) | A premise, a fictional cast and a running time | A timed sequence of drawable beats, spoken lines and intentional pauses |
