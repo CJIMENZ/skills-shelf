@@ -1,6 +1,6 @@
 # Skills Shelf
 
-38 skills you can hand to an AI agent: think a problem through, lead and check other agents, free a disk with proof, plan, judge and prepare a video, and publish with a way back. Two of them, the narrated storyboard and the mock daily brief, come with worked fictional examples and are the easiest place to start.
+45 skills you can hand to an AI agent: think a problem through, lead and check other agents, free a disk with proof, plan, judge and prepare a video, and publish with a way back. Two of them, the narrated storyboard and the mock daily brief, come with worked fictional examples and are the easiest place to start.
 
 In these files "the owner" means you, the person whose yes counts, and "the lead" means the session in charge. Numbers and "traps already hit" come from our own runs on one Mac. Yours will differ.
 
@@ -21,6 +21,7 @@ To search a folder of notes offline and cite the original file and lines, use th
 | --- | --- | --- |
 | [Run the ship](skills/run-the-ship/SKILL.md) | Work you want led for you | One recommendation at a time to answer yes, no or something else |
 | [Build enterprise](skills/build-enterprise/SKILL.md) | A goal too big for one worker | A small team with checkpoints and cost rules |
+| [Tempest](skills/tempest/SKILL.md) | A goal in several parts, judged by eye or taste | Fresh workers, files as shared memory and proof before "done" |
 | [Choose agent pattern](skills/choose-agent-pattern/SKILL.md) | A job that might need more than one agent | A nine-line card with the shape and the stop rule |
 | [Plan, do, check, act squad](skills/plan-do-check-act-squad/SKILL.md) | One job with separate parts | One joined result, checked by someone who did not build it |
 | [Create manager](skills/create-manager/SKILL.md) | A workstream that needs a manager | A scoped handoff, checked for existing owners first |
@@ -31,8 +32,10 @@ To search a folder of notes offline and cite the original file and lines, use th
 | Choose a skill | Start with | Take away |
 | --- | --- | --- |
 | [Brief temporary worker](skills/brief-temporary-worker/SKILL.md) | A one-off job for a short-lived worker | A brief that brings back a result you can check |
+| [Brief a worker](skills/brief-a-worker/SKILL.md) | Any bounded task to delegate | A short, complete brief; pairs with Tempest |
 | [Design agent handoffs](skills/design-agent-handoffs/SKILL.md) | Work that passes between two or more agents | A contract, a results file and a verdict file, with a checker |
 | [Hand over a worker](skills/hand-over-a-worker/SKILL.md) | A worker that is nearly full or stopped | A checkpoint page a fresh worker can start from |
+| [Versioned handoff](skills/versioned-handoff/SKILL.md) | A project whose state just changed | A numbered handoff and a measured state page |
 | [Claude worker types](skills/claude-worker-types/SKILL.md) | A narrow job that keeps coming back | A Claude Code agent file that starts small, and a check on it |
 | [Put a card to the owner](skills/put-a-card-to-the-owner/SKILL.md) | A decision only one person can make | One question under 120 words, with both sides and the undo |
 
@@ -41,6 +44,10 @@ To search a folder of notes offline and cite the original file and lines, use th
 | Choose a skill | Start with | Take away |
 | --- | --- | --- |
 | [Independent check](skills/independent-check/SKILL.md) | A finished job someone else made | Use as is, use after these fixes, or do not use |
+| [Blind judge swap](skills/blind-judge-swap/SKILL.md) | Two or more versions of one thing | A pick from fresh judges who saw them in swapped order |
+| [Analyst pass](skills/analyst-pass/SKILL.md) | A round where something went wrong | One checkable rule for the next round |
+| [Cost tally](skills/cost-tally/SKILL.md) | Worker jobs and what each used | Cost for each finished thing |
+| [Preflight](skills/preflight/SKILL.md) | A new kind of job | A read-only pass or fail list of tools and disk space |
 | [Apply-ready change](skills/apply-ready-change/SKILL.md) | A change to files you may not touch | A tested set that goes in, and out, with one command |
 
 ### Scheduled jobs
@@ -118,7 +125,7 @@ cp -Rn skills-shelf/skills/jinx ~/.claude/skills/
 - **One changes files you name:** `apply-ready-change` starts with a dry run and keeps a backup. No skill here carries a standing approval.
 - **Some touch live services with your own sign-in:** `vercel-preview-then-promote` and `youtube-api-upload`. The second has a tested pre-flight check, but no upload has been made with its steps yet.
 - **Some cost money at another company** if you use its service: `neon-relay-video` and `background-music`.
-- **Not everything is proven.** `content-recipe` has not had a full rebuild run from it, and `claude-worker-types` has not been tried on a preloaded skill.
+- **Not everything is proven.** `content-recipe` has not had a full rebuild run from it, `claude-worker-types` has not been tried on a preloaded skill, and no test has shown the `tempest` method beating one agent at equal cost.
 
 ## Accounts and dependencies
 
