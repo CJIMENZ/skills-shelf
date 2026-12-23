@@ -1,12 +1,23 @@
 # Skills Shelf
 
-45 skills you can hand to an AI agent: think a problem through, lead and check other agents, free a disk with proof, plan, judge and prepare a video, and publish with a way back. Two of them, the narrated storyboard and the mock daily brief, come with worked fictional examples and are the easiest place to start.
+Here's what I'm sharing: how to work with AI, how to make videos and games, how to ship software, and how to run your own media tools and keep the work organized. This shelf holds the written part, 45 skills you can hand to an AI agent.
+
+| | What it's about | Start here |
+| --- | --- | --- |
+| **1** | [AI and code, demystified](https://github.com/CJIMENZ/skills-shelf#1-ai-and-code-demystified) | [AI Coffee Shop](https://www.aicoffeeshop.dev/), my free course |
+| **2** | [Videos and games](https://github.com/CJIMENZ/skills-shelf#2-videos-and-games) | [From Blender to Unreal to AI video](https://www.youtube.com/watch?v=K2SvzSFzYeI), a five-minute film |
+| **3** | [Delivering software](https://github.com/CJIMENZ/skills-shelf#3-delivering-software) | [Put a website live](https://www.aicoffeeshop.dev/quests.html#13), a short side quest |
+| **4** | [Media engines and organized work](https://github.com/CJIMENZ/skills-shelf#4-media-engines-and-organized-work) | [AI video with the internet off](https://github.com/CJIMENZ/offline-video-generation), real timings from one Mac |
+
+New to skills? Two of them, the narrated storyboard and the mock daily brief, come with worked fictional examples and are the easiest place to start.
 
 In these files "the owner" means you, the person whose yes counts, and "the lead" means the session in charge. Numbers and "traps already hit" come from our own runs on one Mac. Yours will differ.
 
 To search a folder of notes offline and cite the original file and lines, use the [offline retrieval kit](https://cjimenz.github.io/CJIMENZ/kits/#retrieval-recipes). To try the storyboard skill, follow the [Module 05 exercise](https://github.com/CJIMENZ/ai-coffee-shop-course/blob/main/labs.md#module-05) or find another task in the [agent guide](https://github.com/CJIMENZ/CJIMENZ/blob/main/AGENTS.md).
 
-### Thinking it through
+## 1. AI and code, demystified
+
+How do you AI? Get the idea clear, pick the right amount of help, then check what comes back.
 
 | Choose a skill | Start with | Take away |
 | --- | --- | --- |
@@ -14,20 +25,64 @@ To search a folder of notes offline and cite the original file and lines, use th
 | [Rubber duck with AI](skills/rubber-duck-with-ai/SKILL.md) | An unfamiliar problem and a need to talk | Your thoughts in order, before you choose a tool |
 | [Unravel](skills/unravel/SKILL.md) | A conversation that wandered off | The live goal and the exact next step |
 | [Question, then improve](skills/question-then-improve/SKILL.md) | A tool, routine or workstream that keeps running | An honest answer on whether it should exist, and one to three fixes |
+| [Choose agent pattern](skills/choose-agent-pattern/SKILL.md) | A job that might need more than one agent | A nine-line card with the shape and the stop rule |
+| [Claude worker types](skills/claude-worker-types/SKILL.md) | A narrow job that keeps coming back | A Claude Code agent file that starts small, and a check on it |
+| [Claude hooks and timers](skills/claude-hooks-and-timers/SKILL.md) | Something that should run by itself | A draft hook or timer, and what would stop it |
+| [Independent check](skills/independent-check/SKILL.md) | A finished job someone else made | Use as is, use after these fixes, or do not use |
+| [Blind judge swap](skills/blind-judge-swap/SKILL.md) | Two or more versions of one thing | A pick from fresh judges who saw them in swapped order |
+| [Analyst pass](skills/analyst-pass/SKILL.md) | A round where something went wrong | One checkable rule for the next round |
 
-### Leading agents
+## 2. Videos and games
+
+We build game worlds so we can film in them. Start on paper, build a place, bridge to AI video, then get the cut ready.
+
+| Choose a skill | Start with | Take away |
+| --- | --- | --- |
+| [Narrated storyboard](skills/narrated-storyboard/SKILL.md) | A premise, a fictional cast and a running time | A timed sequence of drawable beats, spoken lines and intentional pauses |
+| [Scripts before renders](skills/scripts-before-renders/SKILL.md) | A pile of video ideas | Blind scores, and the few scripts worth filming |
+| [Zone for a web world](skills/zone-for-a-web-world/SKILL.md) | One place in a three.js world | A folder of models that passes two checkers |
+| [Neon Relay video](skills/neon-relay-video/SKILL.md) | A scene built in a game engine | A cut that switches between the engine and photoreal AI footage |
+| [Review video without playback](skills/review-video-without-playback/SKILL.md) | A cut, and an agent that cannot hear or watch | Measurements, stills and a short watch list for a person |
+| [Prepare video for upload](skills/prepare-video-for-upload/SKILL.md) | An approved cut | Title, description, captions, cover and checklist; it uploads nothing |
+| [YouTube API upload](skills/youtube-api-upload/SKILL.md) | An approved cut and your own uploader | A private-only pre-flight check and a safe way to resume |
+| [Content recipe](skills/content-recipe/SKILL.md) | A finished video | A page someone else can rebuild it from |
+
+Want to play first? [Paper Flight](https://github.com/CJIMENZ/paper-flight) is a one-minute game you can open in a browser or rebuild in Unreal. [Content Factory](https://github.com/CJIMENZ/content-factory) makes a 12-second film you can change.
+
+## 3. Delivering software
+
+GitHub and Vercel. Look at a preview, send it live, and know the way back.
+
+| Choose a skill | Start with | Take away |
+| --- | --- | --- |
+| [Vercel preview, then promote](skills/vercel-preview-then-promote/SKILL.md) | A site change to review online | The reviewed build live, and a way back |
+| [Apply-ready change](skills/apply-ready-change/SKILL.md) | A change to files you may not touch | A tested set that goes in, and out, with one command |
+
+## 4. Media engines and organized work
+
+Make video and music on your own terms, and keep a lot of work moving without losing track of it.
+
+### Run your own media tools
+
+| Choose a skill | Start with | Take away |
+| --- | --- | --- |
+| [Local H3 video](skills/local-h3-video/SKILL.md) | An Apple Silicon Mac with ComfyUI | Short clips made on your own machine |
+| [Background music](skills/background-music/SKILL.md) | A narrated cut | An instrumental bed that stays under the voice |
+
+### Lead the work
 
 | Choose a skill | Start with | Take away |
 | --- | --- | --- |
 | [Run the ship](skills/run-the-ship/SKILL.md) | Work you want led for you | One recommendation at a time to answer yes, no or something else |
 | [Build enterprise](skills/build-enterprise/SKILL.md) | A goal too big for one worker | A small team with checkpoints and cost rules |
 | [Tempest](skills/tempest/SKILL.md) | A goal in several parts, judged by eye or taste | Fresh workers, files as shared memory and proof before "done" |
-| [Choose agent pattern](skills/choose-agent-pattern/SKILL.md) | A job that might need more than one agent | A nine-line card with the shape and the stop rule |
 | [Plan, do, check, act squad](skills/plan-do-check-act-squad/SKILL.md) | One job with separate parts | One joined result, checked by someone who did not build it |
 | [Create manager](skills/create-manager/SKILL.md) | A workstream that needs a manager | A scoped handoff, checked for existing owners first |
 | [Open workers here](skills/open-workers-here/SKILL.md) | A list of independent tasks in Codex | Visible workers with a fitting model and receipts |
+| [Cost tally](skills/cost-tally/SKILL.md) | Worker jobs and what each used | Cost for each finished thing |
+| [Preflight](skills/preflight/SKILL.md) | A new kind of job | A read-only pass or fail list of tools and disk space |
 
-### Briefs and handoffs
+### Hand work over
 
 | Choose a skill | Start with | Take away |
 | --- | --- | --- |
@@ -36,29 +91,18 @@ To search a folder of notes offline and cite the original file and lines, use th
 | [Design agent handoffs](skills/design-agent-handoffs/SKILL.md) | Work that passes between two or more agents | A contract, a results file and a verdict file, with a checker |
 | [Hand over a worker](skills/hand-over-a-worker/SKILL.md) | A worker that is nearly full or stopped | A checkpoint page a fresh worker can start from |
 | [Versioned handoff](skills/versioned-handoff/SKILL.md) | A project whose state just changed | A numbered handoff and a measured state page |
-| [Claude worker types](skills/claude-worker-types/SKILL.md) | A narrow job that keeps coming back | A Claude Code agent file that starts small, and a check on it |
 | [Put a card to the owner](skills/put-a-card-to-the-owner/SKILL.md) | A decision only one person can make | One question under 120 words, with both sides and the undo |
 
-### Checking and learning
+### See what is running
 
 | Choose a skill | Start with | Take away |
 | --- | --- | --- |
-| [Independent check](skills/independent-check/SKILL.md) | A finished job someone else made | Use as is, use after these fixes, or do not use |
-| [Blind judge swap](skills/blind-judge-swap/SKILL.md) | Two or more versions of one thing | A pick from fresh judges who saw them in swapped order |
-| [Analyst pass](skills/analyst-pass/SKILL.md) | A round where something went wrong | One checkable rule for the next round |
-| [Cost tally](skills/cost-tally/SKILL.md) | Worker jobs and what each used | Cost for each finished thing |
-| [Preflight](skills/preflight/SKILL.md) | A new kind of job | A read-only pass or fail list of tools and disk space |
-| [Apply-ready change](skills/apply-ready-change/SKILL.md) | A change to files you may not touch | A tested set that goes in, and out, with one command |
-
-### Scheduled jobs
-
-| Choose a skill | Start with | Take away |
-| --- | --- | --- |
-| [Claude hooks and timers](skills/claude-hooks-and-timers/SKILL.md) | Something that should run by itself | A draft hook or timer, and what would stop it |
+| [Live ops dashboard](skills/live-ops-dashboard/SKILL.md) | Logs, receipts or any data file | A picture-first local page that says when its data is old |
 | [Check a routine ran](skills/check-routine-ran/SKILL.md) | A dashboard that looks stale | What really ran, before anyone raises an alarm |
 | [Diagnose a routine timeout](skills/diagnose-routine-timeout/SKILL.md) | A job killed at its time limit | A timeline and the smallest fix |
+| [Mock daily brief](skills/mock-daily-brief/SKILL.md) | An explicit selection of anonymous mock cards | A dated brief that preserves changes, discrepancies and missing details |
 
-### Files and disk
+### Keep files and disks in order
 
 | Choose a skill | Start with | Take away |
 | --- | --- | --- |
@@ -68,37 +112,9 @@ To search a folder of notes offline and cite the original file and lines, use th
 | [Clear rebuildable caches](skills/clear-rebuildable-caches/SKILL.md) | Large build folders | Space back, with a command to rebuild each one |
 | [Organize a cloud drive](skills/organize-cloud-drive/SKILL.md) | A messy drive | Moves planned in a table, tried dry, with undo receipts |
 
-### Stories and video
+## By someone else, and worth having
 
-| Choose a skill | Start with | Take away |
-| --- | --- | --- |
-| [Narrated storyboard](skills/narrated-storyboard/SKILL.md) | A premise, a fictional cast and a running time | A timed sequence of drawable beats, spoken lines and intentional pauses |
-| [Scripts before renders](skills/scripts-before-renders/SKILL.md) | A pile of video ideas | Blind scores, and the few scripts worth filming |
-| [Neon Relay video](skills/neon-relay-video/SKILL.md) | A scene built in a game engine | A cut that switches between the engine and photoreal AI footage |
-| [Local H3 video](skills/local-h3-video/SKILL.md) | An Apple Silicon Mac with ComfyUI | Short clips made on your own machine |
-| [Background music](skills/background-music/SKILL.md) | A narrated cut | An instrumental bed that stays under the voice |
-| [Review video without playback](skills/review-video-without-playback/SKILL.md) | A cut, and an agent that cannot hear or watch | Measurements, stills and a short watch list for a person |
-| [Prepare video for upload](skills/prepare-video-for-upload/SKILL.md) | An approved cut | Title, description, captions, cover and checklist; it uploads nothing |
-| [YouTube API upload](skills/youtube-api-upload/SKILL.md) | An approved cut and your own uploader | A private-only pre-flight check and a safe way to resume |
-| [Content recipe](skills/content-recipe/SKILL.md) | A finished video | A page someone else can rebuild it from |
-
-### Websites, dashboards and worlds
-
-| Choose a skill | Start with | Take away |
-| --- | --- | --- |
-| [Vercel preview, then promote](skills/vercel-preview-then-promote/SKILL.md) | A site change to review online | The reviewed build live, and a way back |
-| [Live ops dashboard](skills/live-ops-dashboard/SKILL.md) | Logs, receipts or any data file | A picture-first local page that says when its data is old |
-| [Zone for a web world](skills/zone-for-a-web-world/SKILL.md) | One place in a three.js world | A folder of models that passes two checkers |
-
-### Daily notes
-
-| Choose a skill | Start with | Take away |
-| --- | --- | --- |
-| [Mock daily brief](skills/mock-daily-brief/SKILL.md) | An explicit selection of anonymous mock cards | A dated brief that preserves changes, discrepancies and missing details |
-
-### By someone else, and worth having
-
-**Grill Me** is by Matt Pocock and is not copied here. It interviews you about a plan until the open questions are settled. Get it from its home, [mattpocock/skills](https://github.com/mattpocock/skills), under his MIT license. Jinx, above, is our gentler take on the same need.
+**Grill Me** is by Matt Pocock and is not copied here. It interviews you about a plan until the open questions are settled. Get it from its home, [mattpocock/skills](https://github.com/mattpocock/skills), under his MIT license. Jinx, in track 1, is our gentler take on the same need.
 
 ## Try a skill
 
