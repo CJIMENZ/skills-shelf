@@ -1,0 +1,4 @@
+interface:
+  display_name: "Neon Relay Video"
+  short_description: "Compare Unreal worlds with photoreal AI shots"
+  default_prompt: "Use $neon-relay-video to plan a matched Unreal and live-action style comparison with varied camera angles."

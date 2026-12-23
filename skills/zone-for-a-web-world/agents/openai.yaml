@@ -1,0 +1,4 @@
+interface:
+  display_name: "Zone For A Web World"
+  short_description: "Build one walkable place that fits a shared 3D world"
+  default_prompt: "Use $zone-for-a-web-world to build this plot and pass both checkers."

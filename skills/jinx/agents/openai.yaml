@@ -1,0 +1,4 @@
+interface:
+  display_name: "Jinx · Intent Alignment"
+  short_description: "Align intent and grow ideas with Snowball Loop"
+  default_prompt: "Use $jinx to align my intent and snowball one proposal at a time."
