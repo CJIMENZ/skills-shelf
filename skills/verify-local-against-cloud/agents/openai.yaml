@@ -1,0 +1,4 @@
+interface:
+  display_name: "Verify Local Against Cloud"
+  short_description: "Match a local file to its cloud copy before removal"
+  default_prompt: "Use $verify-local-against-cloud to prove these local files match their cloud copies before either is removed."

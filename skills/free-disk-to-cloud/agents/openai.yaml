@@ -1,0 +1,4 @@
+interface:
+  display_name: "Free Disk to Cloud"
+  short_description: "Send the largest files to Drive, verify, then delete"
+  default_prompt: "Use $free-disk-to-cloud to free space on this disk, largest files first."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Review Video Without Playback"
+  short_description: "Measure a cut and hand a person a short watch list"
+  default_prompt: "Use $review-video-without-playback to review this cut: measure the file, pull stills, and write the watch list for a person."

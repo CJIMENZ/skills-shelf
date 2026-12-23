@@ -1,0 +1,4 @@
+interface:
+  display_name: "Diagnose Routine Timeout"
+  short_description: "Find where a timed-out routine spent its seconds"
+  default_prompt: "Use $diagnose-routine-timeout to work out why this routine keeps hitting its limit and draft the smallest fix without applying it."

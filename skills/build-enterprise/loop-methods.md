@@ -1,0 +1,9 @@
+# Loop methods: what AI can afford that a human team cannot
+
+Reach for these when a question can be settled by looking rather than debating. Each turn must be the cheapest experiment that could settle the question; the loop burns tokens too, so stop when the answer is good enough for the decision at hand.
+
+- **Search instead of choice.** Generate or render many cheap variants, filter them numerically (a script, a metric), have independent judges rank the survivors, and breed the winners. Use for looks, layouts, parameters, names, prompts.
+- **Speculative execution.** When a decision is open and the options are cheap to try, run every option in parallel at low cost and decide by looking at results, instead of researching which to pick. Kill the losers at once.
+- **Independent blind judges.** Give judges the outputs and a rubric, not your preference or the author's name. Run two or three and keep disagreements for a stronger reviewer. Simulated judges rank options cheaply but are weak evidence: use them to cut the field, and let a measurable check or the owner decide the final call. Put the unmodified baseline into every blind comparison, and look at the winner yourself before adopting it. Run one: a 900-variant numeric search optimised its proxy metrics, and blind judges then preferred the unmodified original over six of its eight finalists. Treat proxy metrics as filters, not the objective.
+- **Alternative routes around a blocked dependency.** When something is blocked (an install, a source, a service), name the route around it (a no-admin install, a portable build, a fixture, a different source) and put a worker on each route. Never route around a denied permission or an owner-only step; that is the one limit a worker does not attack.
+- **Verify before widening.** One rough end-to-end deliverable on disk before the fleet grows; one scout before three briefs.

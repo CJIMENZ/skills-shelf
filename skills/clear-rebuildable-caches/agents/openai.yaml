@@ -1,0 +1,4 @@
+interface:
+  display_name: "Clear Rebuildable Caches"
+  short_description: "Remove build files that can be made again"
+  default_prompt: "Use $clear-rebuildable-caches to find and clear build output safely."

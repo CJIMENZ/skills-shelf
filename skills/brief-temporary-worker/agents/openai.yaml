@@ -1,0 +1,4 @@
+interface:
+  display_name: "Brief Temporary Worker"
+  short_description: "Brief a one-off worker that reports to one lead"
+  default_prompt: "Use $brief-temporary-worker to write the brief for this one-off worker job."

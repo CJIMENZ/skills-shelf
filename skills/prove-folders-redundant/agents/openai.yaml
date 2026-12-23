@@ -1,0 +1,4 @@
+interface:
+  display_name: "Prove Folders Redundant"
+  short_description: "Prove a folder is a full copy before reclaiming space"
+  default_prompt: "Use $prove-folders-redundant to show whether this folder is fully contained in its copy and what removing it would free."
