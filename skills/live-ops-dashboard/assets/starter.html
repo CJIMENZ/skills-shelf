@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>New page</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="house.css">
+<style>
+/* Cards share the whole window; a card with "wide" takes two columns. */
+#alerts{display:flex;gap:.7rem;flex-wrap:wrap;padding:0 .7rem .7rem}#alerts:empty{display:none}
+body{min-height:100dvh;display:flex;flex-direction:column}
+#app{flex:1;display:grid;gap:.7rem;padding:0 .7rem .7rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr));grid-auto-rows:minmax(13rem,1fr)}
+.wide{grid-column:span 2}@media (max-width:640px){.wide{grid-column:auto}}
+.card .plot{flex:1;min-height:7rem;margin-top:.4rem}
+.rows{overflow:auto;flex:1;min-height:0;margin-top:.3rem}
+.row{display:grid;grid-template-columns:minmax(0,1fr) 25% 5rem;gap:.7rem;align-items:center;padding:.3rem 0;border-top:1px solid var(--line);font-size:.9rem}
+.row b{text-align:right;white-space:nowrap}.row span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.row i{height:.45rem;border-radius:.25rem}
+</style>
+</head>
+<body>
+<nav id="nav" aria-label="Pages"></nav>
+<div id="alerts" role="alert"></div>
+<main id="app"></main>
+<script src="house.js"></script>
+<script>
+/* Draws whatever is in the data file: same name as this page, .json. The fields are in references/house-style.md. */
+const FILE = location.pathname.split('/').pop().replace(/\.html$/, '.json');
+let D = null, SHAPE = '';
+const color = c => ['ssd', 'mac', 'drive', 'bad'].includes(c.color) ? `var(--${c.color})` : 'var(--drive)';
+const stale = () => !D || Date.now() / 1000 - D.updated_epoch > (D.stale_after_seconds || 60);
+function render() {
+  const shape = JSON.stringify(D.cards.map(c => [c.type, c.title, c.wide]));
+  if (shape !== SHAPE) { SHAPE = shape; $('app').innerHTML = D.cards.map((c, i) => `<section class="card ${c.type === 'number' ? 'tile' : ''} ${c.wide ? 'wide' : ''}"><h2>${esc(c.title)}</h2>${c.type === 'number' ? `<div class="v" id="v${i}"></div>` : ''}<div class="${{ring: 'ring', list: 'rows'}[c.type] || 'plot'}" id="b${i}"></div><div class="facts" id="f${i}"></div></section>`).join(''); fill(); }
+  D.cards.forEach((c, i) => {
+    if (c.type === 'ring') put('b' + i, ring(pct(c.value, c.of), color(c), c.big ?? num(pct(c.value, c.of)) + '%', esc(c.unit || ''), c.from == null ? null : pct(c.from, c.of), c.title));
+    else if (c.type === 'list') { const m = Math.max(1, ...c.rows.map(r => r.value)); put('b' + i, c.rows.map(r => `<div class="row" title="${esc(r.name)}"><span>${esc(r.name)}</span><i style="width:${Math.max(2, 100 * r.value / m)}%;background:${color(c)}"></i><b>${esc(r.label ?? num(r.value))}</b></div>`).join('')); }
+    else draw('b' + i, (c.points || []).map(([t, v]) => ({t, v})), [['v', c.title, color(c)]], {bars: c.type === 'bars', axis: c.type !== 'number', unit: c.unit || ''});
+    if (c.type === 'number') put('v' + i, `${stale() ? '–' : esc(c.big ?? num(c.value))} <small>${esc(c.unit || '')}</small>`);
+    put('f' + i, facts((c.facts || []).map(x => x.map(esc))));
+  });
+}
+/* The last card takes whatever is left of its line, so the window has no empty corner. */
+function fill() { const g = $('app'), l = g.lastElementChild; if (!l) return; l.style.gridColumn = ''; const cols = getComputedStyle(g).gridTemplateColumns.split(' ').length, w = (g.clientWidth - parseFloat(getComputedStyle(g).paddingLeft) * 2) / cols, at = Math.round((l.offsetLeft - g.offsetLeft) / w); if (cols > at + 1) l.style.gridColumn = `span ${cols - at}`; }
+function tick() { put('alerts', [...(stale() ? ['No reading' + (D ? ' since ' + at('whm', D.updated_epoch) : '')] : []), ...(D && D.alerts || [])].map(x => `<b>${esc(x)}</b>`).join('')); }
+async function load() { const d = await fetch(FILE, {cache: 'no-cache'}).then(r => r.ok ? r.json() : null).catch(() => null); if (d) { D = d; document.title = d.title; render(); } tick(); }
+load(); setInterval(load, 10000);
+addEventListener('resize', () => { if (D) { fill(); render(); } });
+</script>
+<script src="bar.js"></script>
+</body>
+</html>

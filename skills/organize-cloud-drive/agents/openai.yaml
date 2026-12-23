@@ -1,0 +1,4 @@
+interface:
+  display_name: "Organize Cloud Drive"
+  short_description: "File, rename and de-duplicate Drive with undo"
+  default_prompt: "Use $organize-cloud-drive to plan and tidy my Drive, dry run first."

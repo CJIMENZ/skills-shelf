@@ -1,0 +1,4 @@
+interface:
+  display_name: "Check Routine Ran"
+  short_description: "Read the run ledger before raising a routine alarm"
+  default_prompt: "Use $check-routine-ran to tell me which scheduled routines ran today and which left no output."

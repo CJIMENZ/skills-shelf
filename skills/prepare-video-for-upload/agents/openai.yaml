@@ -1,0 +1,4 @@
+interface:
+  display_name: "Prepare Video For Upload"
+  short_description: "Build the upload pack and checklist for a finished cut"
+  default_prompt: "Use $prepare-video-for-upload to build the publish pack and checklist for this cut. Upload nothing."

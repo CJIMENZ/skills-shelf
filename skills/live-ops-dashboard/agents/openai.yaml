@@ -1,0 +1,4 @@
+interface:
+  display_name: "Live Ops Dashboard"
+  short_description: "Local live pages in the house style"
+  default_prompt: "Use $live-ops-dashboard to show this job on a live local page."
