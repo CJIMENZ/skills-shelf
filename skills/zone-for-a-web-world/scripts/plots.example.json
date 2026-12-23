@@ -1,0 +1,51 @@
+{
+ "world": {
+  "minX": -100,
+  "maxX": 100,
+  "minZ": -100,
+  "maxZ": 100
+ },
+ "plots": [
+  {
+   "id": "hub",
+   "job": 0,
+   "name": "Home",
+   "x": 0,
+   "z": 0,
+   "w": 80,
+   "d": 72,
+   "gate": "all"
+  },
+  {
+   "id": "cafe",
+   "job": 2,
+   "name": "Cafe",
+   "x": -28,
+   "z": 68,
+   "w": 48,
+   "d": 48,
+   "gate": "north"
+  },
+  {
+   "id": "chapel",
+   "job": 3,
+   "name": "Chapel",
+   "x": -68,
+   "z": 0,
+   "w": 48,
+   "d": 48,
+   "gate": "east"
+  },
+  {
+   "id": "terrain",
+   "job": 4,
+   "name": "Terrain",
+   "x": 0,
+   "z": 0,
+   "w": 200,
+   "d": 200,
+   "gate": "all",
+   "world": true
+  }
+ ]
+}
